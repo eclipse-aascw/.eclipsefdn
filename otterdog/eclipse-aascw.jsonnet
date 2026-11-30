@@ -155,6 +155,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-cli-swiss-knife') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Provide a set of command-line utilities to manipulate and convert AAS environments.",
@@ -168,6 +169,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-cpp') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in C++. ",
@@ -195,6 +197,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-csharp') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in C#. ",
@@ -228,6 +231,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-csharp-protobuf') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       description: "Convert AAS instances between C# and C# ProtoBuf objects.",
       secret_scanning: "disabled",
@@ -240,6 +244,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-golang') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in Go.",
@@ -254,6 +259,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
       allow_forking: false,
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       description: "Handle data structures for the HTTP API of the Asset Administration Shell (AAS) V3.0.",
       private: true,
@@ -265,6 +271,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-java') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       description: "Manipulate, verify and de/serialize asset administration shells in Java.",
       gh_pages_build_type: "legacy",
@@ -314,6 +321,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-micropython') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       description: "Manipulate, verify and de/serialize asset administration shells in Micropython. ",
       has_wiki: false,
@@ -332,6 +340,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-python') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in Python.",
@@ -361,6 +370,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-python-protobuf') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       description: "Convert Asset Administration Shells V3.0 between Python and ProtoBuf objects.",
       homepage: "",
       secret_scanning: "disabled",
@@ -399,6 +409,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0-typescript') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in TypeScript. ",
@@ -429,6 +440,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0rc02-csharp') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in C#.",
@@ -462,6 +474,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0rc02-python') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in Python.",
@@ -491,6 +504,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0rc02-react-editor') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Edit AAS in a React app.",
@@ -533,6 +547,7 @@ orgs.newOrg('dt.aascw', 'eclipse-aascw') {
     orgs.newRepo('aas-core3.0rc02-typescript') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       delete_branch_on_merge: false,
       dependabot_alerts_enabled: false,
       description: "Manipulate, verify and de/serialize asset administration shells in TypeScript.",
